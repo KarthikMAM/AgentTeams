@@ -1,0 +1,11 @@
+{
+  "name": "team-starter",
+  "displayName": "Team Starter",
+  "version": "0.1.0",
+  "description": "Starter plugin demonstrating skills, agents, and hooks",
+  "author": {
+    "name": "Karthik M A M"
+  },
+  "license": "MIT",
+  "keywords": ["starter", "template"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "agent-teams",
+  "description": "AgentTeams plugin marketplace — plugins live in ./plugins/<name> subdirectories",
+  "owner": {
+    "name": "Karthik M A M"
+  },
+  "plugins": [
+    {
+      "name": "team-starter",
+      "source": "./plugins/team-starter",
+      "description": "Starter plugin demonstrating skills, agents, and hooks",
+      "category": "productivity",
+      "keywords": ["starter", "template"]
+    }
+  ]
+}

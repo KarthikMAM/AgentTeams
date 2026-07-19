@@ -1,0 +1,17 @@
+{
+  "description": "Example hook: logs a message after file edits",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/post-edit.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
